@@ -44,7 +44,7 @@ print(f"Błąd MAE (Random Forest):    {rf_error:.4f}")
 print("-" * 30)
 
 # Porównanie dla wybranych krajów
-countries = ["USA", "POL", "GER", "CHN"]
+countries = ["USA", "POL", "GER", "CHN", "IND"]
 comparison = test[test["team"].isin(countries)][["team", "year", "medals", "predictions", "rf_predictions"]]
 print("Porównanie predykcji:")
 print(comparison)
